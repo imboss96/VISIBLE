@@ -1,0 +1,121 @@
+/* Gig Card Styles */
+.gig-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.gig-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.gig-image {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.gig-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.price-badge{
+  position:absolute;
+  right:10px;
+  bottom:10px;
+  background:rgba(255,255,255,0.95);
+  padding:6px 10px;
+  border-radius:8px;
+  font-weight:700;
+  box-shadow:0 2px 6px rgba(0,0,0,0.12);
+}
+
+.gig-content {
+  padding: 1rem;
+}
+
+.row{display:flex;gap:0.75rem;align-items:center}
+.seller-avatar{width:40px;height:40px;border-radius:50%;object-fit:cover}
+
+.gig-content h3 {
+  font-size: 1rem;
+  margin: 0 0 0.5rem 0;
+  color: #222;
+  font-weight: 600;
+}
+
+.seller {
+  font-size: 0.875rem;
+  color: #999;
+  margin-bottom: 0.5rem;
+}
+
+.gig-rating {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.875rem;
+}
+
+.reviews {
+  color: #999;
+}
+
+.description {
+  font-size: 0.875rem;
+  color: #666;
+  margin-bottom: 1rem;
+  line-height: 1.4;
+}
+
+.gig-footer {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.price {font-weight:600;color:#222}
+
+.btn-contact {
+  padding: 0.5rem 1rem;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-size: 0.875rem;
+}
+
+.btn-contact:hover {
+  background: #764ba2;
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px){
+  .gig-image{height:150px}
+  .gig-content h3{font-size:0.95rem}
+  .description{font-size:0.82rem}
+}
+
+@media (min-width: 769px) and (max-width:1199px){
+  .gig-image{height:180px}
+}
+
+@media (min-width: 1200px){
+  .gig-image{height:220px}
+  .gig-content h3{font-size:1.05rem}
+}
+
+@media (min-width: 1920px){
+  .gig-image{height:280px}
+  .gig-content h3{font-size:1.15rem}
+  .description{font-size:0.95rem}
+}

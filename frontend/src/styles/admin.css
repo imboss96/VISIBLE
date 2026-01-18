@@ -1,0 +1,110 @@
+/* Admin Dashboard Styles */
+.admin-dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.admin-dashboard h1 {
+  color: #222;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+}
+
+.admin-tabs {
+  display: flex;
+  gap: 0;
+  border-bottom: 2px solid #eee;
+  margin-bottom: 2rem;
+}
+
+.admin-tabs .tab {
+  padding: 1rem 1.5rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  color: #999;
+  transition: all 0.3s;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -2px;
+}
+
+.admin-tabs .tab:hover {
+  color: #667eea;
+}
+
+.admin-tabs .tab.active {
+  color: #667eea;
+  border-bottom-color: #667eea;
+}
+
+.flagged-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.flagged-item {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-left: 4px solid #ff6b6b;
+}
+
+.flagged-item h3 {
+  margin: 0 0 0.5rem 0;
+  color: #222;
+}
+
+.flagged-item p {
+  margin: 0.5rem 0;
+  color: #666;
+}
+
+.reason {
+  background: #fff3cd;
+  padding: 0.75rem;
+  border-radius: 4px;
+  color: #856404;
+  font-weight: 500;
+}
+
+.seller, .poster {
+  font-size: 0.9rem;
+  color: #999;
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.btn-approve, .btn-reject {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.btn-approve {
+  background: #51cf66;
+  color: white;
+}
+
+.btn-approve:hover {
+  background: #40c057;
+}
+
+.btn-reject {
+  background: #ff6b6b;
+  color: white;
+}
+
+.btn-reject:hover {
+  background: #fa5252;
+}

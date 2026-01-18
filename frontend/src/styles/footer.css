@@ -1,0 +1,14 @@
+/* Footer styles */
+.app-footer{background:#0f172a;color:#e6eef8;margin-top:48px}
+.footer-inner{display:flex;gap:32px;padding:40px 16px;max-width:1300px;margin:0 auto}
+.footer-col{flex:1}
+.footer-col h4{margin:0 0 12px 0;color:#fff}
+.footer-col ul{list-style:none;padding:0;margin:0}
+.footer-col ul li{margin:8px 0}
+.footer-col ul li a{color:rgba(255,255,255,0.9);text-decoration:none;font-size:0.95rem}
+.footer-disclaimer p{color:rgba(255,255,255,0.8);font-size:0.95rem;line-height:1.4}
+.footer-bottom{border-top:1px solid rgba(255,255,255,0.04);padding:12px 16px;color:rgba(255,255,255,0.68);font-size:0.9rem}
+
+@media (max-width:768px){
+  .footer-inner{flex-direction:column;padding:24px}
+}

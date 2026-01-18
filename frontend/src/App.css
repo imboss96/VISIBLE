@@ -1,0 +1,75 @@
+/* Minimal global styles so import './App.css' resolves */
+:root{
+  --bg: #ffffff;
+  --fg: #111827;
+  --muted: #6b7280;
+}
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{
+  margin:0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:var(--bg);
+  color:var(--fg);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+
+/* Responsive utilities and breakpoints */
+:root{
+  --bp-mobile: 480px;
+  --bp-tablet: 768px;
+  --bp-desktop: 1200px;
+  --bp-tv: 1920px;
+  /* The navbar includes a large search row; reserve sufficient top padding so content isn't hidden beneath it */
+  --navbar-height: 110px;
+}
+
+/* Fluid typography: scale between mobile and desktop */
+html{
+  font-size: 16px;
+}
+@media (max-width: 480px){
+  html{font-size:15px}
+}
+@media (min-width: 769px) and (max-width:1199px){
+  html{font-size:16px}
+}
+@media (min-width: 1200px){
+  html{font-size:17px}
+}
+@media (min-width: 1920px){
+  html{font-size:18px}
+}
+
+/* Utility: container that adapts to very large screens */
+.container{
+  width:100%;
+  max-width:1400px;
+  margin:0 auto;
+  padding:0 1rem;
+}
+
+/* Add top padding for the fixed navbar so content doesn't hide under it */
+.app-content{padding-top:var(--navbar-height,110px)}
+
+/* Responsive adjustments: reduce reserved top space on very large screens and small mobile */
+@media (min-width: 1200px) {
+  :root{ --navbar-height: 96px; }
+}
+@media (max-width: 480px) {
+  :root{ --navbar-height: 140px; }
+}
+
+/* Improve tap targets on small screens */
+button, .btn-primary, .google-btn, .nav-link {
+  touch-action: manipulation;
+}
+
+/* High-level orientation support for car-like narrow displays */
+@media (max-aspect-ratio: 10/3) and (max-width: 800px){
+  /* very wide but short screens: increase readable line-height and stack items */
+  body{line-height:1.6}
+}
